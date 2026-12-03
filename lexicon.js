@@ -366,9 +366,9 @@ const KALOB_LEXICON = [
     { word: 'plazh', cat: 'Modificative', pos: 'Adverb', eng: 'somewhere / at some place' },
 
     // NOUNS / NUMBERS
-    { word: 'sen', cat: 'Noun/Number', pos: 'Noun', eng: 'To be (identity) / is / was' },
-    { word: 'svbh', cat: 'Noun/Number', pos: 'Noun', eng: 'To exist / to survive / to store (save) / systemic persistence' },
-    { word: 'stvz', cat: 'Noun/Number', pos: 'Noun', eng: 'To be at / to be present / located at' },
+    { word: 'sen', cat: 'Noun/Number', pos: 'Noun', eng: 'To be (symmetrical identity A = B) / modal & derived attributive anchor' },
+    { word: 'svbh', cat: 'Noun/Number', pos: 'Noun', eng: 'To exist / to survive / to occur / systemic persistence (strictly intransitive)' },
+    { word: 'stvz', cat: 'Noun/Number', pos: 'Noun', eng: 'To be at / to be present / situated in (space, time, or ongoing frame)' },
     { word: 'plong', cat: 'Noun/Number', pos: 'Noun', eng: 'To be a type of / to belong to (a class or system) / set membership / component of' },
     { word: 'log', cat: 'Noun/Number', pos: 'Noun', eng: 'Position / coordinate / seat / status / slot' },
     { word: 'son', cat: 'Noun/Number', pos: 'Noun', eng: 'Zone / region / district / area' },
@@ -572,7 +572,7 @@ const KALOB_LEXICON = [
     { word: 'phreg', cat: 'Noun/Number', pos: 'Noun', eng: 'To smell / fragrance' },
     { word: 'ponz', cat: 'Noun/Number', pos: 'Noun', eng: 'To answer / reply' },
     { word: 'koldh', cat: 'Noun/Number', pos: 'Noun', eng: 'To follow / to obey / to submit' },
-    { word: 'mand', cat: 'Noun/Number', pos: 'Noun', eng: 'To preserve / to maintain / to guarantee / fighting entropy' },
+    { word: 'mand', cat: 'Noun/Number', pos: 'Noun', eng: 'To preserve / to maintain / to guarantee / fighting entropy / to store (save)' },
     { word: 'twjh', cat: 'Noun/Number', pos: 'Noun', eng: 'To touch / physical contact / intentional haptic targeting' },
     { word: 'rilz', cat: 'Noun/Number', pos: 'Noun', eng: 'To understand / to comprehend / to successfully parse meaning' },
     { word: 'speg', cat: 'Noun/Number', pos: 'Noun', eng: 'Speculation / cognitive processing / to think / to ponder' },
