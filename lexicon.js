@@ -593,6 +593,7 @@ const KALOB_LEXICON = [
     { word: 'trebh', cat: 'Noun/Number', pos: 'Noun', eng: 'Skillful / agile / dexterous / physically clever' },
     { word: 'qard', cat: 'Noun/Number', pos: 'Noun', eng: 'Clumsy / awkward / dull / uncoordinated' },
     { word: "cim", cat: "Noun/Number", pos: "Noun", eng: "Label / tag / tab / tally slip / physical metadata token" },
+    { word: "phlag", cat: "Noun/Number", pos: "Noun", eng: "Flag / banner / pennant" },
     { word: 'ren', cat: 'Noun/Number', pos: 'Noun', eng: 'Person / human / people' },
     { word: 'min', cat: 'Noun/Number', pos: 'Noun', eng: 'The people / citizen / populace / biological demographic' },
     { word: 'svm', cat: 'Noun/Number', pos: 'Noun', eng: 'To dwell / to reside / to inhabit / geographic anchoring' },
