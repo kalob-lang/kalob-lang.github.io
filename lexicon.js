@@ -740,7 +740,7 @@ const KALOB_LEXICON = [
     { word: 'rad', cat: 'Noun/Number', pos: 'Noun', eng: 'To compare / ratio' },
     { word: 'plwz', cat: 'Noun/Number', pos: 'Noun', eng: 'To add / plus' },
     { word: 'swb', cat: 'Noun/Number', pos: 'Noun', eng: 'To subtract / to reduce' },
-    { word: 'phragd', cat: 'Noun/Number', pos: 'Noun', eng: 'To divide / separate / fraction / portion / second' },
+    { word: 'phragd', cat: 'Noun/Number', pos: 'Noun', eng: 'To divide / separate / fraction / portion / minute (unit of time)' },
     { word: 'skwnd', cat: 'Noun/Number', pos: 'Noun', eng: 'Second / instant / atomic pulse' },
     { word: 'pan', cat: 'Noun/Number', pos: 'Noun', eng: 'Noon / midday / solar zenith' },
     { word: 'mijh', cat: 'Noun/Number', pos: 'Noun', eng: 'Midnight / dead of night / solar nadir' },
