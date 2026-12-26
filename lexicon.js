@@ -1220,6 +1220,7 @@ const KALOB_SUFFIXES = {
         { suffix: 'od', name: 'Science Expression', desc: 'general scientific expression (-ia, -ium, -on)' },
         { suffix: 'id', name: 'Physical Collectivity', desc: 'physical collectivity or generality (-age, -ry, -ware)' },
         { suffix: 'em', name: 'Maker', desc: 'maker, manufacturer (-maker, -smith, -wright)' },
+        { suffix: 'ab', name: 'Unit', desc: 'unit of (meter, gram, joule)' },
         { suffix: 'ez', name: 'Inhabitant', desc: 'inhabitant of (-ian, -ese, -ite)' },
         { suffix: 'ag', name: 'Spouse', desc: 'spouse of (-husband, -wife)' }
     ],
