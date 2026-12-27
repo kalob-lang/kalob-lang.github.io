@@ -78,7 +78,7 @@ const KALOB_CORPUS = [
                     { text: "Qhind", lexeme: "qhind-ø", gloss: "wind-N" },
                     { text: "Nordhij", lexeme: "nordh-ij", gloss: "north-PTCP.GNOM" },
                     { text: "thame", lexeme: "tham-e", gloss: "stop-V.PST" },
-                    { text: "phinzh", lexeme: "phinzh", gloss: "finally.ADV" },
+                    { text: "prizh", lexeme: "prizh", gloss: "finally.ADV" },
                     { text: "tezd.", lexeme: "tezd-ø", gloss: "attempt-N" }
                 ]
             },
