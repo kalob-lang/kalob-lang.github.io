@@ -1201,6 +1201,7 @@ const KALOB_LEXICON = [
     { word: 'prezm', cat: 'Noun/Number', pos: 'Noun', eng: 'To guess / to hypothesize / to estimate / unverified inference' },
     { word: 'phvd', cat: 'Noun/Number', pos: 'Noun', eng: 'Playing card / domino / game tile / rigid signboard / plaque / badge / brand' },
     { word: 'phranjh', cat: 'Noun/Number', pos: 'Noun', eng: 'Pattern / stripe / grain / texture lines / to tattoo' },
+    { word: 'mvn', cat: 'Noun/Number', pos: 'Noun', eng: 'Previous / prior / preceding / first (in time or order) / former' },
 
     // INTERJECTIONS
     { word: "w!", cat: 'Interjection', eng: "Yearning / Insufficient (If only!, Not Enough!, More!)" },
