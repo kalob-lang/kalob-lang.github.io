@@ -834,7 +834,7 @@ const KALOB_LEXICON = [
     { word: 'shvg', cat: 'Noun/Number', pos: 'Noun', eng: 'Sugar / sweet / carbohydrate' },
     { word: 'swzd', cat: 'Noun/Number', pos: 'Noun', eng: 'Cooked meal / cooked rice / sustenance' },
     { word: 'qhid', cat: 'Noun/Number', pos: 'Noun', eng: 'Wheat / barley / grain-based food (bread root)' },
-    { word: 'pherm', cat: 'Noun/Number', pos: 'Noun', eng: 'Alcohol / wine / liquor / fermented drink' },
+    { word: 'nyol', cat: 'Noun/Number', pos: 'Noun', eng: 'Alcohol / liquor / distilled beverage' },
     { word: 'tard', cat: 'Noun/Number', pos: 'Noun', eng: 'Sour / acid / tart' },
     { word: 'kharjh', cat: 'Noun/Number', pos: 'Noun', eng: 'Bitter / hardship / suffering' },
     { word: 'phejh', cat: 'Noun/Number', pos: 'Noun', eng: 'Vegetable / dish / cuisine' },
@@ -1202,6 +1202,14 @@ const KALOB_LEXICON = [
     { word: 'phvd', cat: 'Noun/Number', pos: 'Noun', eng: 'Playing card / domino / game tile / rigid signboard / plaque / badge / brand' },
     { word: 'phranjh', cat: 'Noun/Number', pos: 'Noun', eng: 'Pattern / stripe / grain / texture lines / to tattoo' },
     { word: 'mvn', cat: 'Noun/Number', pos: 'Noun', eng: 'Previous / prior / preceding / first (in time or order) / former' },
+    { word: 'temb', cat: 'Noun/Number', pos: 'Noun', eng: 'Block / cube / chunk / lump / ingot / discrete 3D solid mass' },
+    { word: 'kol', cat: 'Noun/Number', pos: 'Noun', eng: 'Bottom / floor / base / underside / vertical minimum boundary' },
+    { word: 'kib', cat: 'Noun/Number', pos: 'Noun', eng: 'Bucket / barrel / tub / vat / wide-mouth open cylindrical vessel' },
+    { word: 'syajh', cat: 'Noun/Number', pos: 'Noun', eng: 'Fence / railing / balustrade / pen / permeable linear barrier or UI bar' },
+    { word: 'qez', cat: 'Noun/Number', pos: 'Noun', eng: 'Rail / track / guideway / fixed linear travel channel' },
+    { word: 'chadh', cat: 'Noun/Number', pos: 'Noun', eng: 'To crouch / to squat / lowered knee-bent posture' },
+    { word: 'khrabh', cat: 'Noun/Number', pos: 'Noun', eng: 'Shovel / spade / trowel / spatula / flat blade for undercutting and lifting layers' },
+    { word: 'chong', cat: 'Noun/Number', pos: 'Noun', eng: 'To brew / to ferment / controlled biochemical steeping or alchemy' },
 
     // INTERJECTIONS
     { word: "w!", cat: 'Interjection', eng: "Yearning / Insufficient (If only!, Not Enough!, More!)" },
